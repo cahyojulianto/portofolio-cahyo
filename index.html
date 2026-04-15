@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Cahyo Julianto</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            overflow-x: hidden;
+            background: linear-gradient(270deg, #74ebd5, #ACB6E5, #74ebd5);
+            background-size: 600% 600%;
+            animation: gradientMove 10s ease infinite;
+        }
+
+        @keyframes gradientMove {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* LOADING */
+        #loading {
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(270deg, #3498db, #6dd5fa, #2980b9);
+            background-size: 600% 600%;
+            animation: gradientMove 6s ease infinite;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-size: 24px;
+            z-index: 9999;
+        }
+
+        .overlay {
+            display: none;
+            background: rgba(255,255,255,0.9);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+            text-align: center;
+            animation: slideUp 1s ease;
+        }
+
+        .profile-img {
+            width: 180px;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 5px solid #3498db;
+            margin-bottom: 15px;
+            transition: 0.4s;
+        }
+
+        .profile-img:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 25px #3498db;
+        }
+
+        .section {
+            text-align: left;
+            margin-top: 20px;
+            padding: 10px;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        .section:hover {
+            background-color: #f0f8ff;
+            transform: translateY(-5px);
+        }
+
+        .section h2 {
+            border-bottom: 2px solid #ddd;
+            padding-bottom: 5px;
+        }
+
+        .highlight {
+            font-weight: bold;
+        }
+
+        @keyframes slideUp {
+            from {
+                transform: translateY(50px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- LOADING SCREEN -->
+<div id="loading">
+    Loading Portofolio...
+</div>
+
+<!-- ISI WEBSITE -->
+<div class="overlay" id="mainContent">
+    <div class="container">
+
+        <img src="foto.jpg" class="profile-img">
+
+        <h1>Cahyo Julianto</h1>
+
+        <div class="section">
+            <h2>Data Diri</h2>
+            <p><span class="highlight">Sekolah:</span> SMK Yadika 9 Bintara</p>
+            <p><span class="highlight">Kelas:</span> XI TJKT 1</p>
+            <p><span class="highlight">Tempat, Tanggal Lahir:</span> Kebumen, 28 Juli 2009</p>
+            <p><span class="highlight">Tempat Tinggal:</span> Jatibening Estate</p>
+        </div>
+
+        <div class="section">
+            <h2>Pengalaman Magang</h2>
+            <p>Kementerian Pariwisata, Gedung Sapta Pesona</p>
+        </div>
+
+        <div class="section">
+            <h2>Keahlian</h2>
+            <p>Dapat Memikat Semua Cewe</p>
+        </div>
+
+        <div class="section">
+            <h2>Kelebihan</h2>
+            <p>Disukain Banyak cewe</p>
+        </div>
+
+        <div class="section">
+            <h2>Kekurangan</h2>
+            <p>Gada kekurangannya</p>
+        </div>
+
+    </div>
+</div>
+
+<script>
+    window.onload = function() {
+        setTimeout(() => {
+            document.getElementById("loading").style.display = "none";
+            document.getElementById("mainContent").style.display = "block";
+        }, 2000);
+    }
+</script>
+
+</body>
+</html>
